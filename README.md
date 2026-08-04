@@ -1,5 +1,12 @@
 # Smart Irrigation System
 
+> **Note:** this standalone irrigation firmware has been superseded by
+> [**smart-agriculture-system**](https://github.com/FURYBALA/smart-agriculture-system),
+> the full team project this was originally part of — irrigation +
+> on-device disease detection + a Flutter app, properly credited to
+> all three team members. This repo is kept as-is as a smaller,
+> single-purpose reference.
+
 Automatic plant watering on an ESP32-CAM. Reads soil moisture and
 ambient temperature/humidity, and drives a relay-controlled pump when
 the soil drops below a set threshold — no cloud dependency required to
